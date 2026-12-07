@@ -1,0 +1,16 @@
+# Secrets
+.env
+*.env
+*.key
+*.pem
+id_*
+
+# Container runtime data (contains logs, databases, credentials)
+stacks/**/data/
+stacks/**/work/
+stacks/**/conf/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
