@@ -19,8 +19,8 @@ I generated a key pair on the admin workstation, copied the public key to the se
 
 ```bash
 # On the workstation
-ssh-keygen -t ed25519 -C "nitro5-admin"
-ssh-copy-id oliver@SFT-01   # done once, before disabling passwords
+ssh-keygen -t ed25519 -C "workstation-admin"
+ssh-copy-id admin@SFT-01   # done once, before disabling passwords
 ```
 
 Server-side settings are in a drop-in file, so the distro's default `sshd_config` stays untouched:
@@ -34,7 +34,7 @@ sudo sshd -t && sudo systemctl reload ssh   # validate before reload
 **Check:**
 
 ```bash
-ssh -o PubkeyAuthentication=no oliver@SFT-01
+ssh -o PubkeyAuthentication=no admin@SFT-01
 # → Permission denied (publickey).   ✅ password login refused
 ```
 

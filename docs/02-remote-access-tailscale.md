@@ -20,7 +20,7 @@ sudo tailscale up
 The Windows workstation runs the Tailscale client too. SSH from the workstation goes to the server's Tailscale name or address, so it works the same at home or away.
 
 ```bash
-ssh oliver@sft-01   # resolved via Tailscale MagicDNS
+ssh admin@sft-01   # resolved via Tailscale MagicDNS
 ```
 
 ## Security notes
